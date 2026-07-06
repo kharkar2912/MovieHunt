@@ -30,6 +30,12 @@ const Carosual = () => {
         <div className='w-full h-screen bg-gray-700 flex items-center justify-center text-white text-3xl font-semibold'>
           <h3>4</h3>
         </div>
+        <div className='w-full h-screen bg-gray-700 flex items-center justify-center text-white text-3xl font-semibold'>
+          <h3>4</h3>
+        </div>
+        <div className='w-full h-screen bg-gray-700 flex items-center justify-center text-white text-3xl font-semibold'>
+          <h3>4</h3>
+        </div>
       </Slider.default>
     </div>
   )
