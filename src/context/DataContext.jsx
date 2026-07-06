@@ -8,11 +8,12 @@ export const DataProvider = ({ children }) => {
 
   const fetchAllProducts = async () => {
     try {
-      const res = await axios.get("https://fakestoreapi.com/products");
-      console.log(res.data);
-      const productData = res.data
-      setData(productData)
-      
+      const res = await axios.get("https://api.themoviedb.org/3/trending/movie/day?api_key=c2b2450a7d2e59a0d4e951029f99dd83");
+
+      const productData = res.data.results;
+      // console.log(productData);
+      setData(productData);
+
     } catch (error) {
       console.log(error);
     }

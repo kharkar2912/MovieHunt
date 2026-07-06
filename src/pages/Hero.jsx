@@ -1,5 +1,6 @@
 import React from 'react'
-import Carosual from '../components/Carosual'
+import Carosual from '../components/carosual'
+
 
 const Hero = () => {
   return (
