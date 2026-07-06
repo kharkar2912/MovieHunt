@@ -4,7 +4,7 @@ import { Link, NavLink } from 'react-router-dom'
 
 const SideNav = () => {
   return (
-    <div className='bg-black text-white flex flex-col w-[150px] p-5  min-h-screen   items-center'>
+    <div className='bg-black text-white flex flex-col w-36 p-5  min-h-screen   items-center'>
       <div className='flex justify-center items-center '>
         <Link to={"#"}>
         

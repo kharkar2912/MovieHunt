@@ -15,10 +15,10 @@ const App = () => {
        <Route element={<Layout />}>
        <Route path='/' element={<Home />} />
        <Route path='/movies' element={<Movies />} />
-       <Route path='/search' element={<Search />} />
        <Route path='/tvshow' element={<TvShow />} />
        <Route path='/whishlist' element={<Whishlist />} />
-        </Route>
+       <Route path='/search' element={<Search />} />
+      </Route>
       </Routes>
     </div>
   )
