@@ -3,7 +3,7 @@ import { NavLink } from 'react-router-dom'
 
 const TopNav = () => {
   return (
-    <div>
+    <div className='absolute top-0 z-20 w-full'  >
       <ul className='flex justify-center gap-6 items-center h-25 w-full'>
         <li><NavLink to={'/'} className={({ isActive }) =>
           `px-40 py-2 rounded-full border-2 border-red-500 transition-all duration-300 ${isActive

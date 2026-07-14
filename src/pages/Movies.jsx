@@ -1,9 +1,10 @@
 import React from 'react'
+import Carosual from '../components/carosual'
 
 const Movies = () => {
   return (
     <div>
-      Movies
+      <Carosual />
     </div>
   )
 }

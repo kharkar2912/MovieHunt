@@ -8,9 +8,9 @@ const Layout = () => {
     <div className='flex min-h-screen'>
         <SideNav/>
       
-     <div className='w-full'>
+     <div className='w-full  relative'>
       <TopNav />
-      <Outlet />
+      <Outlet className="absolute top-5"/>
      </div>
     </div>
   )
